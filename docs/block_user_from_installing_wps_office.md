@@ -1,6 +1,6 @@
 ---
 title: Block User from Installing WPS Office
-category: Security & Access Control
+category: Delfi Issue
 author: Admin
 date: 2026-11-26
 ---
