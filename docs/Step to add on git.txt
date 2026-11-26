@@ -1,5 +1,6 @@
 To update docs if use git+render
 
 git add docs/
+git add .
 git commit -m "add"
 git push origin main
